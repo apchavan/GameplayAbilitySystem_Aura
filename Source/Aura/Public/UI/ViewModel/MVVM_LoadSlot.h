@@ -29,9 +29,6 @@ public:
 	void InitializeSlot();
 
 	UPROPERTY()
-	FString LoadSlotName;
-
-	UPROPERTY()
 	int32 SlotIndex;
 
 	UPROPERTY()
@@ -39,9 +36,11 @@ public:
 
 	void SetPlayerName(FString InPlayerName);
 	void SetMapName(FString InMapName);
+	void SetLoadSlotName(FString InLoadSlotName);
 
 	FString GetPlayerName() const { return PlayerName; }
 	FString GetMapName() const { return MapName; }
+	FString GetLoadSlotName() const { return LoadSlotName; }
 
 private:
 
@@ -52,4 +51,7 @@ private:
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, FieldNotify, Setter, Getter, meta = (AllowPrivateAccess = "true"))
 	FString MapName;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, FieldNotify, Setter, Getter, meta = (AllowPrivateAccess = "true"))
+	FString LoadSlotName;
 };
